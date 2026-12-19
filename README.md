@@ -4,7 +4,7 @@ Source code for the BLF website.
 
 ## Clone the repository
 
-Use an SSH key linked to a GitHub account with access to this private repository.
+Use an SSH key linked to your GitHub account.
 
 ```sh
 git clone git@github.com:B-Kosev/blf-web.git
@@ -29,6 +29,13 @@ paths such as `/program` and `/registration`. Existing static files should
 still be served directly. No application backend is required. For a site
 mounted in a subdirectory, pass an absolute base path, for example
 `npm run build -- --base=/blf/`.
+
+## GitHub Pages deployment
+
+Changes pushed to `main` deploy to [the GitHub Pages site](https://b-kosev.github.io/blf-web/).
+The workflow runs the tests, builds the site with the Pages base path, and
+generates static entry pages for direct links. Set the registration options
+below as GitHub Actions variables and rerun the workflow to apply changes.
 
 ## Pages
 

@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T17:21:49Z",
+  "title": "Design System: Bulgarian Leadership Forum",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#161b1c",
+        "tonalRamp": [
+          "oklch(15% 0.0020 211.1)",
+          "oklch(26% 0.0041 211.1)",
+          "oklch(37% 0.0059 211.1)",
+          "oklch(48% 0.0071 211.1)",
+          "oklch(60% 0.0067 211.1)",
+          "oklch(72% 0.0050 211.1)",
+          "oklch(84% 0.0031 211.1)",
+          "oklch(95% 0.0012 211.1)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "#415352",
+        "tonalRamp": [
+          "oklch(15% 0.0058 192.2)",
+          "oklch(26% 0.0119 192.2)",
+          "oklch(37% 0.0170 192.2)",
+          "oklch(48% 0.0206 192.2)",
+          "oklch(60% 0.0193 192.2)",
+          "oklch(72% 0.0146 192.2)",
+          "oklch(84% 0.0090 192.2)",
+          "oklch(95% 0.0036 192.2)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Teal",
+        "canonical": "#006b60",
+        "tonalRamp": [
+          "oklch(15% 0.0220 182.7)",
+          "oklch(26% 0.0448 182.7)",
+          "oklch(37% 0.0642 182.7)",
+          "oklch(48% 0.0778 182.7)",
+          "oklch(60% 0.0727 182.7)",
+          "oklch(72% 0.0549 182.7)",
+          "oklch(84% 0.0338 182.7)",
+          "oklch(95% 0.0135 182.7)"
+        ]
+      },
+      "accent-dark": {
+        "role": "primary",
+        "displayName": "Deep Teal",
+        "canonical": "#004d45",
+        "tonalRamp": [
+          "oklch(15% 0.0175 183.1)",
+          "oklch(26% 0.0356 183.1)",
+          "oklch(37% 0.0511 183.1)",
+          "oklch(48% 0.0618 183.1)",
+          "oklch(60% 0.0578 183.1)",
+          "oklch(72% 0.0437 183.1)",
+          "oklch(84% 0.0269 183.1)",
+          "oklch(95% 0.0107 183.1)"
+        ]
+      },
+      "pine": {
+        "role": "secondary",
+        "displayName": "Pine",
+        "canonical": "#103e38",
+        "tonalRamp": [
+          "oklch(15% 0.0130 182.9)",
+          "oklch(26% 0.0266 182.9)",
+          "oklch(37% 0.0381 182.9)",
+          "oklch(48% 0.0461 182.9)",
+          "oklch(60% 0.0431 182.9)",
+          "oklch(72% 0.0326 182.9)",
+          "oklch(84% 0.0201 182.9)",
+          "oklch(95% 0.0080 182.9)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Warm Paper",
+        "canonical": "#faf8f5",
+        "tonalRamp": [
+          "oklch(15% 0.0012 78.3)",
+          "oklch(26% 0.0024 78.3)",
+          "oklch(37% 0.0034 78.3)",
+          "oklch(48% 0.0042 78.3)",
+          "oklch(60% 0.0039 78.3)",
+          "oklch(72% 0.0029 78.3)",
+          "oklch(84% 0.0018 78.3)",
+          "oklch(95% 0.0007 78.3)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#fff",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(26% 0.0000 0.0)",
+          "oklch(37% 0.0000 0.0)",
+          "oklch(48% 0.0000 0.0)",
+          "oklch(60% 0.0000 0.0)",
+          "oklch(72% 0.0000 0.0)",
+          "oklch(84% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      },
+      "tint": {
+        "role": "secondary",
+        "displayName": "Mint",
+        "canonical": "#e1f1ee",
+        "tonalRamp": [
+          "oklch(15% 0.0045 183.5)",
+          "oklch(26% 0.0092 183.5)",
+          "oklch(37% 0.0132 183.5)",
+          "oklch(48% 0.0160 183.5)",
+          "oklch(60% 0.0149 183.5)",
+          "oklch(72% 0.0113 183.5)",
+          "oklch(84% 0.0069 183.5)",
+          "oklch(95% 0.0028 183.5)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Sage Rule",
+        "canonical": "#c6d8d3",
+        "tonalRamp": [
+          "oklch(15% 0.0053 177.4)",
+          "oklch(26% 0.0109 177.4)",
+          "oklch(37% 0.0156 177.4)",
+          "oklch(48% 0.0189 177.4)",
+          "oklch(60% 0.0176 177.4)",
+          "oklch(72% 0.0133 177.4)",
+          "oklch(84% 0.0082 177.4)",
+          "oklch(95% 0.0033 177.4)"
+        ]
+      },
+      "on-dark": {
+        "role": "neutral",
+        "displayName": "White on Pine",
+        "canonical": "#fff",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(26% 0.0000 0.0)",
+          "oklch(37% 0.0000 0.0)",
+          "oklch(48% 0.0000 0.0)",
+          "oklch(60% 0.0000 0.0)",
+          "oklch(72% 0.0000 0.0)",
+          "oklch(84% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      },
+      "on-dark-muted": {
+        "role": "neutral",
+        "displayName": "Pale Mint on Pine",
+        "canonical": "#d6eeea",
+        "tonalRamp": [
+          "oklch(15% 0.0067 184.7)",
+          "oklch(26% 0.0137 184.7)",
+          "oklch(37% 0.0196 184.7)",
+          "oklch(48% 0.0237 184.7)",
+          "oklch(60% 0.0222 184.7)",
+          "oklch(72% 0.0168 184.7)",
+          "oklch(84% 0.0103 184.7)",
+          "oklch(95% 0.0041 184.7)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Two-line forum title in the About hero."
+      },
+      "page-title": {
+        "displayName": "Page Title",
+        "purpose": "Top-level headings on the supporting pages."
+      },
+      "section-title": {
+        "displayName": "Section Title",
+        "purpose": "Major content sections."
+      },
+      "item-title": {
+        "displayName": "Item Title",
+        "purpose": "Working-network titles and subsections."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default reading size."
+      },
+      "prose": {
+        "displayName": "Prose",
+        "purpose": "Longer editorial and practical information."
+      },
+      "nav-label": {
+        "displayName": "Navigation Label",
+        "purpose": "Primary route links."
+      },
+      "action-label": {
+        "displayName": "Action Label",
+        "purpose": "Primary and secondary next steps."
+      },
+      "network-label": {
+        "displayName": "Network Label",
+        "purpose": "Working-network preview destinations."
+      }
+    },
+    "breakpoints": [
+      {
+        "name": "program-columns",
+        "value": "65rem"
+      },
+      {
+        "name": "stacked-introductions",
+        "value": "52rem"
+      },
+      {
+        "name": "single-network-column",
+        "value": "43rem"
+      },
+      {
+        "name": "stacked-hero-actions",
+        "value": "26rem"
+      },
+      {
+        "name": "two-column-navigation",
+        "value": "23rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Filled Action",
+      "kind": "button",
+      "refersTo": "action-primary",
+      "description": "The strongest next step available on the page.",
+      "html": "<a class=\"ds-action\" href=\"#program\">Вижте програмата</a>",
+      "css": ":host { --accent: #006b60; --surface: #fff; --accent-dark: #004d45; --sans: Source Sans 3, system-ui, sans-serif; }\n.ds-action {\n  box-sizing: border-box; display: inline-flex; align-items: center; justify-content: space-between;\n  gap: 0.75rem; min-block-size: 3rem; max-inline-size: 100%;\n  padding: 0.65rem 1rem; border: 1px solid transparent; border-radius: 0.55rem;\n  font: 650 1.0625rem / 1.25 var(--sans); text-decoration: none;\n}\n.ds-action\n::after {\n  flex: none; inline-size: 0.48em; block-size: 0.48em; margin-inline-end: 0.16em;\n  border-block-start: 1.5px solid; border-inline-end: 1.5px solid; transform: rotate(45deg); content: '';\n}\n.ds-action\n:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }\n\n.ds-action:focus-visible { outline-color: var(--accent); }\n\n.ds-action { border-color: var(--accent); background: var(--accent); color: var(--surface); }\n.ds-action:hover { border-color: var(--accent-dark); background: var(--accent-dark); color: var(--surface); }"
+    },
+    {
+      "name": "Secondary Action",
+      "kind": "button",
+      "refersTo": "action-secondary",
+      "description": "A related next step alongside the filled action.",
+      "html": "<a class=\"ds-action\" href=\"#registration\">Условия за кандидатстване</a>",
+      "css": ":host { --accent: #006b60; --accent-dark: #004d45; --sans: Source Sans 3, system-ui, sans-serif; }\n.ds-action {\n  box-sizing: border-box; display: inline-flex; align-items: center; justify-content: space-between;\n  gap: 0.75rem; min-block-size: 3rem; max-inline-size: 100%;\n  padding: 0.65rem 1rem; border: 1px solid transparent; border-radius: 0.55rem;\n  font: 650 1.0625rem / 1.25 var(--sans); text-decoration: none;\n}\n.ds-action\n::after {\n  flex: none; inline-size: 0.48em; block-size: 0.48em; margin-inline-end: 0.16em;\n  border-block-start: 1.5px solid; border-inline-end: 1.5px solid; transform: rotate(45deg); content: '';\n}\n.ds-action\n:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }\n\n.ds-action:focus-visible { outline-color: var(--accent); }\n\n.ds-action { background: transparent; color: var(--accent); text-decoration: underline; }\n.ds-action:hover { color: var(--accent-dark); }"
+    },
+    {
+      "name": "Main Navigation",
+      "kind": "nav",
+      "refersTo": "site-nav",
+      "description": "The four principal routes with the current route underlined.",
+      "html": "<nav class=\"ds-main-nav\" aria-label=\"Основна навигация\">\n  <a href=\"#about\" aria-current=\"page\">За Форума</a>\n  <a href=\"#program\">Програма 2027</a>\n  <a href=\"#registration\">Регистрация</a>\n  <a href=\"#contacts\">Контакти</a>\n</nav>",
+      "css": ":host { --surface: #fff; --ink: #161b1c; --accent: #006b60; --sans: Source Sans 3, system-ui, sans-serif; }\n.ds-main-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.75rem; background: var(--surface); }\n    .ds-main-nav a {\n      box-sizing: border-box; display: flex; align-items: center; min-block-size: 3rem;\n      padding-block: 0.375rem; border-block-end: 2px solid transparent;\n      color: var(--ink); font: 650 1rem / 1.15 var(--sans); text-decoration: none;\n    }\n    .ds-main-nav a:is(:hover, [aria-current]) { color: var(--accent); border-block-end-color: currentColor; }\n    .ds-main-nav a\n:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }\n\n    @media (max-width: 43rem) {\n      .ds-main-nav { justify-content: space-between; gap: 0 0.25rem; inline-size: 100%; }\n      .ds-main-nav a { min-block-size: 2.75rem; padding-inline: 0.125rem; font-size: clamp(0.875rem, 3.5vw, 1rem); }\n    }\n    @media (max-width: 23rem) { .ds-main-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 0.75rem; } }"
+    },
+    {
+      "name": "Page Jump Links",
+      "kind": "nav",
+      "refersTo": "page-jump",
+      "description": "A compact contents list for routes with multiple practical sections.",
+      "html": "<nav class=\"ds-page-jump\" aria-label=\"В тази страница\">\n  <a href=\"#inquiries\">Запитвания</a>\n  <a href=\"#practical-information\">Практическа информация</a>\n</nav>",
+      "css": ":host { --accent: #006b60; --rule: #c6d8d3; --accent-dark: #004d45; --sans: Source Sans 3, system-ui, sans-serif; }\n.ds-page-jump { display: grid; inline-size: min(100%, 20rem); border-block-start: 2px solid var(--accent); }\n    .ds-page-jump a {\n      box-sizing: border-box; display: flex; align-items: center; justify-content: space-between;\n      gap: 0.75rem; min-block-size: 3rem; padding-block: 0.625rem; border-block-end: 1px solid var(--rule);\n      color: var(--accent); font: 650 1.0625rem / 1.55 var(--sans); text-decoration: none;\n    }\n    .ds-page-jump a:hover { color: var(--accent-dark); text-decoration: underline; }\n    .ds-page-jump a\n:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }\n.ds-page-jump a\n::after {\n  flex: none; inline-size: 0.48em; block-size: 0.48em; margin-inline-end: 0.16em;\n  border-block-start: 1.5px solid; border-inline-end: 1.5px solid; transform: rotate(45deg); content: '';\n}\n\n    .ds-page-jump a[href^=\"#\"]::after { transform: rotate(135deg); }"
+    },
+    {
+      "name": "Network Preview Link",
+      "kind": "card",
+      "refersTo": "network-preview-link",
+      "description": "A short destination row on the mint working-network band.",
+      "html": "<a class=\"ds-network-preview\" href=\"#church-renewal\">Обновяване на църквата</a>",
+      "css": ":host { --rule: #c6d8d3; --surface: #fff; --ink: #161b1c; --accent: #006b60; --sans: Source Sans 3, system-ui, sans-serif; }\n.ds-network-preview {\n      box-sizing: border-box; display: flex; align-items: center; justify-content: space-between;\n      gap: 0.75rem; min-block-size: 4.5rem; padding: 0.875rem clamp(1rem, 2.5vw, 1.75rem);\n      border: 1px solid var(--rule); border-radius: 0.75rem; background: var(--surface); color: var(--ink);\n      font: 720 clamp(1.1875rem, 2.4vw, 1.625rem) / 1.2 var(--sans); text-decoration: none;\n    }\n    .ds-network-preview::after {\n      flex: none; inline-size: 0.45em; block-size: 0.45em; margin-inline-end: 0.15em;\n      border-block-start: 2px solid var(--accent); border-inline-end: 2px solid var(--accent);\n      transform: rotate(45deg); content: '';\n    }\n    .ds-network-preview:hover { border-color: var(--accent); color: var(--accent); }\n    .ds-network-preview\n:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }\n\n    @media (max-width: 43rem) { .ds-network-preview { min-block-size: 3.5rem; } }"
+    },
+    {
+      "name": "Working Network Card",
+      "kind": "card",
+      "refersTo": "network-card",
+      "description": "A linked title and summary for comparing working networks.",
+      "html": "<article class=\"ds-network-card\">\n  <h3><a href=\"#youth-ministry\">Младежко служение</a></h3>\n  <p>За лидери, които работят с млади хора и искат да развиват уменията си за благовестие, ученичество и менторство.</p>\n</article>",
+      "css": ":host { --rule: #c6d8d3; --paper: #faf8f5; --accent: #006b60; --tint: #e1f1ee; --accent-dark: #004d45; --muted: #415352; --sans: Source Sans 3, system-ui, sans-serif; }\n.ds-network-card {\n      position: relative; display: flex; flex-direction: column; gap: 0.75rem;\n      padding: clamp(1rem, 2.2vw, 1.5rem); border: 1px solid var(--rule); border-radius: 0.75rem;\n      background: var(--paper); font-family: var(--sans);\n    }\n    .ds-network-card:is(:hover, :focus-within) { border-color: var(--accent); background: var(--tint); }\n    .ds-network-card h3 { margin: 0; font: 740 clamp(1.375rem, 2.4vw, 1.625rem) / 1.08 var(--sans); letter-spacing: -0.015em; text-wrap: balance; }\n    .ds-network-card a { color: var(--accent); text-decoration-thickness: 0.06em; text-underline-offset: 0.15em; }\n    .ds-network-card a:hover { color: var(--accent-dark); }\n    .ds-network-card a::after { position: absolute; inset: 0; content: ''; }\n    .ds-network-card p { max-inline-size: 64ch; margin: 0; color: var(--muted); font-size: 1.125rem; line-height: 1.45; text-wrap: balance; }\n    .ds-network-card a\n:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }"
+    },
+    {
+      "name": "Notice",
+      "kind": "custom",
+      "refersTo": "notice",
+      "description": "Brief information about a pending publication detail.",
+      "html": "<p class=\"ds-notice\">Работните мрежи предстои да бъдат потвърдени.</p>",
+      "css": ":host { --rule: #c6d8d3; --tint: #e1f1ee; --muted: #415352; --sans: Source Sans 3, system-ui, sans-serif; }\n.ds-notice {\n  box-sizing: border-box; max-inline-size: 64ch; margin: 0; padding: 0.75rem 1rem;\n  border: 1px solid var(--rule); border-radius: 0.5rem; background: var(--tint);\n  color: var(--muted); font: 1.0625rem / 1.55 var(--sans); text-wrap: pretty;\n}"
+    },
+    {
+      "name": "Registration Status",
+      "kind": "custom",
+      "refersTo": "registration-status",
+      "description": "Application status inset with the form action shown when open.",
+      "html": "<div class=\"ds-status\">\n  <p><strong>Кандидатстването е отворено.</strong></p>\n  <a class=\"ds-action\" href=\"#application-form\">Отвори формуляра за кандидатстване в нов раздел</a>\n</div>",
+      "css": ":host { --rule: #c6d8d3; --surface: #fff; --ink: #161b1c; --accent: #006b60; --accent-dark: #004d45; --sans: Source Sans 3, system-ui, sans-serif; }\n.ds-status {\n      padding: 1.125rem 1.25rem; border: 1px solid var(--rule); border-radius: 0.75rem;\n      background: var(--surface); color: var(--ink); font: 1.125rem / 1.4 var(--sans);\n    }\n    .ds-status p { max-inline-size: 64ch; margin: 0; text-wrap: pretty; }\n    .ds-status strong, .ds-status p span { display: block; }\n    .ds-status p span { margin-block-start: 0.25rem; }\n    .ds-status .ds-action { margin-block-start: 1.25rem; }\n\n.ds-action {\n  box-sizing: border-box; display: inline-flex; align-items: center; justify-content: space-between;\n  gap: 0.75rem; min-block-size: 3rem; max-inline-size: 100%;\n  padding: 0.65rem 1rem; border: 1px solid transparent; border-radius: 0.55rem;\n  font: 650 1.0625rem / 1.25 var(--sans); text-decoration: none;\n}\n.ds-action\n::after {\n  flex: none; inline-size: 0.48em; block-size: 0.48em; margin-inline-end: 0.16em;\n  border-block-start: 1.5px solid; border-inline-end: 1.5px solid; transform: rotate(45deg); content: '';\n}\n.ds-action\n:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }\n\n.ds-action:focus-visible { outline-color: var(--accent); }\n\n.ds-action { border-color: var(--accent); background: var(--accent); color: var(--surface); }\n.ds-action:hover { border-color: var(--accent-dark); background: var(--accent-dark); color: var(--surface); }"
+    },
+    {
+      "name": "Schedule Day",
+      "kind": "custom",
+      "refersTo": "schedule-day",
+      "description": "A day panel with aligned times and compact agenda rows.",
+      "html": "<section class=\"ds-schedule-day\">\n  <h3><time datetime=\"2027-03-18\">Четвъртък, 18 март</time></h3>\n  <ul>\n    <li><span>11:30–12:30</span><span>Пристигане, регистрация и настаняване</span></li>\n    <li><span>13:00–14:00</span><span>Работни мрежи, сесия 1</span></li>\n  </ul>\n</section>",
+      "css": ":host { --paper: #faf8f5; --ink: #161b1c; --pine: #103e38; --rule: #c6d8d3; --accent-dark: #004d45; --sans: Source Sans 3, system-ui, sans-serif; }\n.ds-schedule-day { min-inline-size: 0; padding: 1.125rem; background: var(--paper); color: var(--ink); border-block-start: 2px solid var(--pine); font-family: var(--sans); }\n.ds-schedule-day h3 { margin: 0; font-size: 1.1875rem; font-weight: 700; line-height: 1.08; letter-spacing: -0.015em; }\n.ds-schedule-day ul { margin: 0.625rem 0 0; padding: 0; list-style: none; }\n.ds-schedule-day li {\n  display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 0.625rem;\n  padding-block: 0.56rem; border-block-end: 1px solid var(--rule); font-size: 1rem; line-height: 1.35;\n}\n.ds-schedule-day li:last-child { border-block-end: 0; }\n.ds-schedule-day li > :first-child { color: var(--accent-dark); font-weight: 650; font-variant-numeric: tabular-nums; white-space: nowrap; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Gathering Ribbons",
+    "overview": "Broad teal and gold ribbons sweep through the same canvas as the oversized Bulgarian title. The warm canvas and direct typography make room for a short invitation. Mint bands carry that same restraint into pages visitors use to plan attendance.\n\nWhite and warm paper give individual items breathing room inside colored fields. The supporting pages rely on type, dividers and clear links to make dates, status and working networks easy to find.",
+    "keyCharacteristics": [
+      "Bold Bulgarian typography in a single sans-serif family",
+      "Mint fields, dark teal actions and a pine footer",
+      "Flat surfaces with thin rules and modest corner radii",
+      "Teal and gold ribbon artwork in the About hero"
+    ],
+    "rules": [
+      {
+        "name": "The Teal Action Rule",
+        "body": "Use dark teal for the strongest action and for links or rules that guide readers to their next step.",
+        "section": "colors"
+      },
+      {
+        "name": "The Flat Surface Rule",
+        "body": "Separate major regions with paper, white or mint and define their edges with a 1px sage rule where needed.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do place the main available next step in a filled teal action.",
+      "Do use mint fields and 1px sage dividers to group related content.",
+      "Do retain visible keyboard focus and use underlined links in prose.",
+      "Do keep longer copy within a 64ch measure and let layout collapse at the existing breakpoints."
+    ],
+    "donts": [
+      "Don't add drop shadows to panels and cards.",
+      "Don't use the gold from the opening artwork as a second action color.",
+      "Don't give the secondary action the same filled treatment as the primary action."
+    ]
+  }
+}

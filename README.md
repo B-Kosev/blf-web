@@ -42,7 +42,8 @@ mounted in a subdirectory, pass an absolute base path, for example
 The site root opens `/about`. The main menu uses browser history so its
 pages support direct links and Back and Forward navigation. Individual
 working networks have pages under `/program/networks/`, linked from
-`/program#networks`.
+`/program#networks`. Edit speaker and host information on the network's detail
+page in `index.html`. The program card uses the same information.
 
 Edit the page content in `index.html`. To add a page, add a link with the Vite
 base prefix and a matching `<section data-route>` with
@@ -51,16 +52,19 @@ The temporary styles are in `src/style.css`.
 
 ## Google Forms
 
-Registration at `/registration` stays closed until a valid public form
-link is configured. To connect a form, copy `.env.example` to `.env.local`
+Registration at `/registration` shows the pending state until a valid public
+form link is configured. To connect a form, copy `.env.example` to `.env.local`
 and set the public responder URL.
 
 ```dotenv
 VITE_GOOGLE_FORM_URL=https://docs.google.com/forms/d/e/FORM_ID/viewform
 ```
 
-Restart Vite or rebuild the site after changing this value. For a hosted
-build, set the variable in the build environment. The URL is public in
+After the application window ends, set `VITE_REGISTRATION_CLOSED=true`.
+This shows the closed state and hides the form even if its URL is still configured.
+
+Restart Vite or rebuild the site after changing either setting. For a hosted
+build, set the variables in the build environment. The URL is public in
 the frontend bundle. Keep credentials and private data out of it.
 
 `src/google-forms.js` converts a full responder URL into an embed URL and

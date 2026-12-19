@@ -12,8 +12,7 @@
     <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href="%BASE_URL%about" aria-label="Български лидерски форум – за форума">
-          <span class="brand-mark" aria-hidden="true">БЛФ</span>
-          <span class="brand-name" aria-hidden="true">Български<br />лидерски форум</span>
+          Български лидерски форум
         </a>
         <nav class="site-nav" aria-label="Основна навигация">
           <a href="%BASE_URL%about">За Форума</a>
@@ -27,21 +26,25 @@
     <main id="main-content" tabindex="-1">
       <section data-route="/about" data-page-title="За Форума">
         <div class="forum-hero">
-          <div class="hero-art" aria-hidden="true">
-            <span class="hero-orbit"></span>
-            <span class="hero-orbit"></span>
-            <span class="hero-orbit"></span>
-          </div>
           <div class="container hero-inner">
-            <p class="event-date">Планирани дати <span><time datetime="2027-03-18">18</time>–<time datetime="2027-03-20">20 март 2027 г.</time></span></p>
             <h1>Български <span>лидерски форум</span></h1>
-            <p class="hero-lede">Българският лидерски форум събира евангелски християнски лидери за обучение, менторство и сътрудничество.</p>
+            <p class="event-date">Планирани дати <span><time datetime="2027-03-18">18</time>–<time datetime="2027-03-20">20 март 2027 г.</time></span></p>
+            <p class="hero-lede">Обучение, менторство и сътрудничество за евангелски лидери.</p>
             <div class="actions hero-actions">
               <a class="action action-program" href="%BASE_URL%program">Вижте програмата</a>
               <a class="action action-apply" href="%BASE_URL%registration" data-application-cta>Условия за кандидатстване</a>
             </div>
           </div>
+          <div class="hero-art" aria-hidden="true"></div>
         </div>
+
+        <section class="network-preview">
+          <div class="container">
+            <h2>Работни мрежи</h2>
+            <ul class="network-preview-list"></ul>
+            <a class="text-link" href="%BASE_URL%program#networks">Всички работни мрежи</a>
+          </div>
+        </section>
 
         <section class="edition">
           <div class="container edition-inner">
@@ -68,7 +71,7 @@
             <div class="prose">
               <p>Идеята за форума се ражда от нуждата от трайни връзки и учене между лидери от различни църкви, служения, региони, поколения и професии. Форумът допълва съществуващите инициативи за обучение с възможности за взаимна подкрепа и менторство през годината.</p>
               <p>Първото национално издание е планирано за <a href="%BASE_URL%program">18–20 март 2027 г.</a> Форумът предвижда сътрудничество с Европейския лидерски форум (European Leadership Forum, ELF) в обучението, менторството и обмена на ресурси.</p>
-              <p><a href="%BASE_URL%contacts#practical-information">Настаняване за форума през 2027 г.</a></p>
+              <p><a href="%BASE_URL%contacts#accommodation">Настаняване за форума през 2027 г.</a></p>
             </div>
           </section>
 
@@ -115,11 +118,11 @@
               <h1>Програма 2027</h1>
               <p>Първият Български лидерски форум е планиран за <strong><time datetime="2027-03-18">18</time>–<time datetime="2027-03-20">20 март 2027 г.</time></strong> с до 120 участници. Тридневната програма включва работни мрежи, пленарни сесии, практически работилници, време за молитва и възможности за разговори между участниците.</p>
             </div>
-            <div class="page-jump">
+            <nav class="page-jump" aria-label="В тази страница">
               <a href="#networks">Работни мрежи и говорители</a>
               <a href="#schedule">Предварителен график</a>
-              <a href="%BASE_URL%contacts#practical-information">Настаняване</a>
-            </div>
+              <a href="%BASE_URL%contacts#practical-information">Място и настаняване</a>
+            </nav>
           </div>
         </div>
 
@@ -127,47 +130,52 @@
           <section class="program-section" id="networks" tabindex="-1">
             <h2>Работни мрежи и говорители</h2>
             <p>Всеки участник се включва в една мрежа за целия форум. Международен говорител води тематичните сесии, а български домакин насочва разговора към практиката в България.</p>
-            <p class="notice">Мрежите и посочените имена са предложения. Окончателният състав предстои да бъде потвърден.</p>
+            <p class="notice">Работните мрежи предстои да бъдат потвърдени.</p>
 
             <div class="network-grid">
-              <a class="network" href="%BASE_URL%program/networks/church-renewal" aria-labelledby="network-church-renewal">
-                <h3 id="network-church-renewal">Обновяване на църквата</h3>
+              <article class="network">
+                <h3 id="network-church-renewal"><a href="%BASE_URL%program/networks/church-renewal">Обновяване на църквата</a></h3>
                 <p>За пастори и църковни лидери, които работят за духовното здраве, мисията и дългосрочното развитие на своите църкви.</p>
-              </a>
+              </article>
 
-              <a class="network" href="%BASE_URL%program/networks/worship" aria-labelledby="network-worship">
-                <h3 id="network-worship">Хваление и поклонение</h3>
+              <article class="network">
+                <h3 id="network-worship"><a href="%BASE_URL%program/networks/worship">Хваление и поклонение</a></h3>
                 <p>За лидери и екипи, които развиват хвалението и поклонението в местната църква на библейска основа.</p>
-              </a>
+              </article>
 
-              <a class="network" href="%BASE_URL%program/networks/youth-ministry" aria-labelledby="network-youth-ministry">
-                <h3 id="network-youth-ministry">Младежко служение</h3>
+              <article class="network">
+                <h3 id="network-youth-ministry"><a href="%BASE_URL%program/networks/youth-ministry">Младежко служение</a></h3>
                 <p>За лидери, които работят с млади хора и искат да развиват уменията си за благовестие, ученичество и менторство.</p>
-              </a>
+              </article>
 
-              <a class="network" href="%BASE_URL%program/networks/apologetics-and-evangelism" aria-labelledby="network-apologetics-and-evangelism">
-                <h3 id="network-apologetics-and-evangelism">Апологетика и благовестие</h3>
+              <article class="network">
+                <h3 id="network-apologetics-and-evangelism"><a href="%BASE_URL%program/networks/apologetics-and-evangelism">Апологетика и благовестие</a></h3>
                 <p>За лидери, които представят и защитават християнската вяра в разговор със съвременната култура.</p>
-              </a>
+              </article>
 
-              <a class="network" href="%BASE_URL%program/networks/media-and-communications" aria-labelledby="network-media-and-communications">
-                <h3 id="network-media-and-communications">Медии и комуникации</h3>
+              <article class="network">
+                <h3 id="network-media-and-communications"><a href="%BASE_URL%program/networks/media-and-communications">Медии и комуникации</a></h3>
                 <p>За християни, които използват медии и дигитални платформи в подкрепа на църкви, служения и християнското свидетелство.</p>
-              </a>
+              </article>
 
-              <a class="network" href="%BASE_URL%program/networks/christian-counseling" aria-labelledby="network-christian-counseling">
-                <h3 id="network-christian-counseling">Християнско консултиране и душегрижие</h3>
+              <article class="network">
+                <h3 id="network-christian-counseling"><a href="%BASE_URL%program/networks/christian-counseling">Християнско консултиране и душегрижие</a></h3>
                 <p>За пастори, консултанти и лидери, които подкрепят хора в лични, семейни, емоционални и духовни трудности.</p>
-              </a>
+              </article>
             </div>
-            <p class="network-note">Обсъжда се и мрежа „<a href="%BASE_URL%program/networks/arts-and-creativity">Изкуства и творчество</a>“.</p>
+            <p class="network-note">Обсъжда се и мрежа „Изкуства и творчество“.</p>
           </section>
 
-          <section class="program-section schedule-section" id="schedule">
-            <h2>Предварителен график</h2>
+          <section class="program-section schedule-section">
+            <h2 id="schedule" tabindex="-1">Предварителен график</h2>
+            <nav class="schedule-jump" aria-label="График по дни">
+              <a href="#march-18">18 март</a>
+              <a href="#march-19">19 март</a>
+              <a href="#march-20">20 март</a>
+            </nav>
             <div class="program-days">
               <section>
-                <h3><time datetime="2027-03-18">Четвъртък, 18 март</time></h3>
+                <h3 id="march-18" tabindex="-1"><time datetime="2027-03-18">Четвъртък, 18 март</time></h3>
                 <ul class="schedule">
                   <li><span>11:30–12:30</span><span>Пристигане, регистрация и настаняване</span></li>
                   <li><span>13:00–14:00</span><span>Работни мрежи, сесия 1</span></li>
@@ -180,7 +188,7 @@
               </section>
 
               <section>
-                <h3><time datetime="2027-03-19">Петък, 19 март</time></h3>
+                <h3 id="march-19" tabindex="-1"><time datetime="2027-03-19">Петък, 19 март</time></h3>
                 <ul class="schedule">
                   <li><span>07:30–08:00</span><span>Молитва и размисъл</span></li>
                   <li><span>08:00–09:00</span><span>Закуска</span></li>
@@ -196,7 +204,7 @@
               </section>
 
               <section>
-                <h3><time datetime="2027-03-20">Събота, 20 март</time></h3>
+                <h3 id="march-20" tabindex="-1"><time datetime="2027-03-20">Събота, 20 март</time></h3>
                 <ul class="schedule">
                   <li><span>07:30–08:00</span><span>Молитва и размисъл</span></li>
                   <li><span>08:00–09:00</span><span>Закуска</span></li>
@@ -226,15 +234,15 @@
         <div class="container standard-content">
           <dl class="network-people">
             <div>
-              <dt>Говорител</dt>
+              <dt>Предложен говорител</dt>
               <dd><span lang="en">David Brown</span></dd>
             </div>
             <div>
-              <dt>Български домакин</dt>
+              <dt>Предложен български домакин</dt>
               <dd>Николай Иванов</dd>
             </div>
           </dl>
-          <p class="notice">Мрежата и посочените имена са предложения. Окончателният състав предстои да бъде потвърден.</p>
+          <p class="notice">Работната мрежа предстои да бъде потвърдена.</p>
         </div>
       </section>
 
@@ -250,7 +258,7 @@
         <div class="container standard-content">
           <dl class="network-people">
             <div>
-              <dt>Говорител</dt>
+              <dt>Предложен говорител</dt>
               <dd><span lang="en">Angela McKenzie</span></dd>
             </div>
             <div>
@@ -258,7 +266,7 @@
               <dd>Предстои да бъде обявен</dd>
             </div>
           </dl>
-          <p class="notice">Мрежата и посочените имена са предложения. Окончателният състав предстои да бъде потвърден.</p>
+          <p class="notice">Работната мрежа предстои да бъде потвърдена.</p>
         </div>
       </section>
 
@@ -274,7 +282,7 @@
         <div class="container standard-content">
           <dl class="network-people">
             <div>
-              <dt>Говорител</dt>
+              <dt>Предложен говорител</dt>
               <dd><span lang="en">Paul Bowman</span></dd>
             </div>
             <div>
@@ -282,7 +290,7 @@
               <dd>Предстои да бъде обявен</dd>
             </div>
           </dl>
-          <p class="notice">Мрежата и посочените имена са предложения. Окончателният състав предстои да бъде потвърден.</p>
+          <p class="notice">Работната мрежа предстои да бъде потвърдена.</p>
         </div>
       </section>
 
@@ -298,15 +306,15 @@
         <div class="container standard-content">
           <dl class="network-people">
             <div>
-              <dt>Говорител</dt>
+              <dt>Предложен говорител</dt>
               <dd><span lang="en">Stefan Gustavsson</span></dd>
             </div>
             <div>
-              <dt>Български домакин</dt>
+              <dt>Предложен български домакин</dt>
               <dd>Димитър Спасов</dd>
             </div>
           </dl>
-          <p class="notice">Мрежата и посочените имена са предложения. Окончателният състав предстои да бъде потвърден.</p>
+          <p class="notice">Работната мрежа предстои да бъде потвърдена.</p>
         </div>
       </section>
 
@@ -326,11 +334,11 @@
               <dd>Предстои да бъде обявен</dd>
             </div>
             <div>
-              <dt>Български домакин</dt>
+              <dt>Предложен български домакин</dt>
               <dd>Влади Райчинов</dd>
             </div>
           </dl>
-          <p class="notice">Мрежата и посочените имена са предложения. Окончателният състав предстои да бъде потвърден.</p>
+          <p class="notice">Работната мрежа предстои да бъде потвърдена.</p>
         </div>
       </section>
 
@@ -346,25 +354,15 @@
         <div class="container standard-content">
           <dl class="network-people">
             <div>
-              <dt>Говорител</dt>
+              <dt>Предложен говорител</dt>
               <dd><span lang="en">Eric Johnson</span></dd>
             </div>
             <div>
-              <dt>Български домакин</dt>
+              <dt>Предложен български домакин</dt>
               <dd>Николина Ангелова</dd>
             </div>
           </dl>
-          <p class="notice">Мрежата и посочените имена са предложения. Окончателният състав предстои да бъде потвърден.</p>
-        </div>
-      </section>
-
-      <section data-route="/program/networks/arts-and-creativity" hidden>
-        <div class="page-intro">
-          <div class="container">
-            <a class="network-back" href="%BASE_URL%program#networks">Всички работни мрежи</a>
-            <h1>Изкуства и творчество</h1>
-            <p>Включването на тази работна мрежа в програмата на форума се обсъжда.</p>
-          </div>
+          <p class="notice">Работната мрежа предстои да бъде потвърдена.</p>
         </div>
       </section>
 
@@ -378,6 +376,11 @@
                 <span>Формулярът ще бъде публикуван тук.</span>
               </p>
               <p id="registration-open" hidden><strong>Кандидатстването е отворено.</strong></p>
+              <a class="action action-primary" id="form-link" target="_blank" rel="noopener noreferrer" hidden>Отворете формуляра (нов раздел)</a>
+              <p id="registration-closed" hidden>
+                <strong>Кандидатстването приключи.</strong>
+                <span>Ако сте подали кандидатура, <a href="#application-notification">вижте какво следва</a>.</span>
+              </p>
             </div>
           </div>
         </div>
@@ -387,9 +390,14 @@
             <h2>Условия за кандидатстване</h2>
             <div class="prose">
               <p>Участието във форума е с кандидатстване. Форумът е за евангелски лидери с опит и за хора, които тепърва поемат лидерска отговорност в църквата или в своята професионална среда.</p>
-              <p>Организационният екип ще прегледа кандидатурите и ще подбере участниците според визията на форума. Вижте описанията на <a href="%BASE_URL%program#networks">работните мрежи</a>, за да се ориентирате коя е най-подходяща за вас.</p>
-              <p><a href="%BASE_URL%contacts#practical-information">Информация за настаняването</a></p>
-              <a class="action action-primary" id="form-link" target="_blank" rel="noopener noreferrer" hidden>Отвори формуляра за кандидатстване в нов раздел</a>
+              <ol class="application-steps">
+                <li><strong>Подавате кандидатура.</strong> Попълвате формуляра, докато кандидатстването е отворено.</li>
+                <li><strong>Екипът разглежда кандидатурата.</strong> Организационният екип подбира участниците според визията на форума.</li>
+                <li id="application-notification" tabindex="-1"><strong>При одобрение получавате отделно потвърждение.</strong> Начинът и срокът за уведомяване ще бъдат обявени тук.</li>
+              </ol>
+              <p>Вижте описанията на <a href="%BASE_URL%program#networks">работните мрежи</a>, за да се ориентирате коя е най-подходяща за вас.</p>
+              <p><a href="%BASE_URL%contacts#practical-information">Място и настаняване</a></p>
+              <a class="action action-primary" id="form-embed-link" target="_blank" rel="noopener noreferrer" hidden>Отворете формуляра (нов раздел)</a>
             </div>
           </section>
           <iframe id="form-embed" title="Формуляр за кандидатстване" hidden></iframe>
@@ -398,13 +406,17 @@
 
       <section data-route="/contacts" hidden>
         <div class="page-intro">
-          <div class="container">
+          <div class="container intro-grid">
             <h1>Контакти</h1>
+            <nav class="page-jump" aria-label="В тази страница">
+              <a href="#inquiries">Запитвания</a>
+              <a href="#practical-information">Практическа информация</a>
+            </nav>
           </div>
         </div>
 
         <div class="container standard-content">
-          <section class="editorial-row">
+          <section class="editorial-row" id="inquiries" tabindex="-1">
             <h2>Запитвания</h2>
             <div class="prose">
               <p><strong>Павел Павлов</strong> отговаря за комуникацията с участници, църкви и партньори на Българския лидерски форум.</p>
@@ -414,13 +426,23 @@
 
           <section class="editorial-row" id="practical-information" tabindex="-1">
             <h2>Практическа информация</h2>
-            <div class="prose">
-              <h3>Настаняване</h3>
-              <p>За участниците във форума е предвидено настаняване в <strong>парк хотел „Рая Гардън“</strong> на хълма Света гора във Велико Търново. Хотелът разполага с безплатен паркинг.</p>
-              <p>
-                <a href="https://rayagarden.bg/?lang=bg">Сайт на хотела</a> ·
-                <a href="https://www.waze.com/live-map/directions/bg/veliko-tarnovo/veliko-tarnovo/park-hotel-raya-garden?to=place.ChIJ8fJmRTcmqUAR6PohxLg2YBI">Упътване до хотела</a>
-              </p>
+            <div class="prose practical-details">
+              <section>
+                <h3>Място за сесиите</h3>
+                <p>Мястото за сесиите предстои да бъде обявено.</p>
+              </section>
+              <section>
+                <h3>Регистрация на място</h3>
+                <p>Адресът за регистрация при пристигане предстои да бъде обявен.</p>
+              </section>
+              <section id="accommodation" tabindex="-1">
+                <h3>Настаняване</h3>
+                <p>За участниците във форума е предвидено настаняване в <strong>парк хотел „Рая Гардън“</strong> на хълма Света гора във Велико Търново. Хотелът разполага с безплатен паркинг.</p>
+                <p>
+                  <a href="https://rayagarden.bg/?lang=bg">Сайт на хотела</a> ·
+                  <a href="https://www.waze.com/live-map/directions/bg/veliko-tarnovo/veliko-tarnovo/park-hotel-raya-garden?to=place.ChIJ8fJmRTcmqUAR6PohxLg2YBI">Упътване до хотела</a>
+                </p>
+              </section>
             </div>
           </section>
         </div>

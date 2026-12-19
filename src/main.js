@@ -47,8 +47,13 @@ function renderPage() {
   notFound.hidden = current !== notFound
 
   for (const link of links) {
-    if (routeFor(link.pathname) === path) link.setAttribute('aria-current', 'page')
-    else link.removeAttribute('aria-current')
+    const linkPath = routeFor(link.pathname)
+    if (linkPath === path) link.setAttribute('aria-current', 'page')
+    else if (current !== notFound && path.startsWith(linkPath + '/')) {
+      link.setAttribute('aria-current', 'location')
+    } else {
+      link.removeAttribute('aria-current')
+    }
   }
 
   const heading = current.dataset.pageTitle ?? current.querySelector('h1').textContent
@@ -56,21 +61,34 @@ function renderPage() {
   if (path === '/registration') loadRegistrationEmbed()
 }
 
+function pageFragment() {
+  const target = document.getElementById(location.hash.slice(1))
+  if (target && !target.closest('[hidden]')) return target
+}
+
 document.addEventListener('click', event => {
   if (event.defaultPrevented || event.button !== 0
     || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
 
   const link = event.target.closest('a[href]')
-  if (!link || link.target || link.hasAttribute('download') || link.hash
-    || link.origin !== location.origin || !pages.has(routeFor(link.pathname))) return
+  if (!link || link.target || link.hasAttribute('download') || link.origin !== location.origin) return
+
+  const path = routeFor(link.pathname)
+  if (!pages.has(path) || (link.hash && path === routeFor(location.pathname))) return
 
   event.preventDefault()
   if (link.href === location.href) return
 
   history.pushState(null, '', link.href)
   renderPage()
-  main.focus({ preventScroll: true })
-  window.scrollTo(0, 0)
+  const target = pageFragment()
+  if (target) {
+    target.focus({ preventScroll: true })
+    target.scrollIntoView()
+  } else {
+    main.focus({ preventScroll: true })
+    window.scrollTo(0, 0)
+  }
 })
 
 window.addEventListener('popstate', () => {
@@ -89,3 +107,4 @@ if (routeFor(location.pathname) === '/') {
 }
 
 renderPage()
+pageFragment()?.scrollIntoView()

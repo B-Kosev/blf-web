@@ -210,7 +210,7 @@ p + p {
 }
 
 .site-nav a:hover,
-.site-nav a[aria-current='page'] {
+.site-nav a[aria-current] {
   color: var(--accent);
   border-block-end-color: currentColor;
 }
@@ -503,7 +503,7 @@ p + p {
   gap: 0.875rem clamp(1.75rem, 5vw, 5rem);
 }
 
-.about-content > section + section {
+:is(.about-content, .standard-content) > section + section {
   margin-block-start: var(--section-space);
   padding-block-start: var(--section-space);
   border-block-start: 1px solid var(--rule);
@@ -518,6 +518,7 @@ p + p {
   color: var(--ink);
 }
 
+.prose h3 + p,
 .team-section > p,
 .team-grid h3 + p {
   margin-block-start: 0.875rem;
@@ -580,7 +581,7 @@ p + p {
   text-decoration: underline;
 }
 
-.page-jump a::after {
+.page-jump a[href^="#"]::after {
   transform: rotate(135deg);
 }
 
@@ -607,6 +608,13 @@ p + p {
   margin-block: 1.75rem 1rem;
 }
 
+.network,
+.network-note a,
+.network-back {
+  color: inherit;
+  text-decoration: none;
+}
+
 .network {
   display: flex;
   flex-direction: column;
@@ -614,6 +622,12 @@ p + p {
   padding: clamp(1rem, 2.2vw, 1.5rem);
   border: 1px solid var(--rule);
   border-block-start: 2px solid var(--accent);
+}
+
+.network:hover {
+  border-color: var(--accent);
+  background: var(--tint);
+  color: inherit;
 }
 
 .network h3 {
@@ -625,16 +639,37 @@ p + p {
   line-height: 1.45;
 }
 
-.network .network-people {
-  margin-block-start: auto;
-  padding-block-start: 0.75rem;
-  border-block-start: 1px solid var(--rule);
-  font-size: 1rem;
+.network-note a,
+.network-back {
+  font-weight: 650;
 }
 
-.network-people strong {
-  color: var(--ink);
+.network-back {
+  display: inline-block;
+  margin-block-end: 1rem;
+  font-size: 1.0625rem;
+}
+
+.network-people {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1rem;
+  max-inline-size: 38rem;
+  margin: 0 0 1.5rem;
+}
+
+.network-people div {
+  padding-block-start: 0.75rem;
+  border-block-start: 2px solid var(--accent);
+}
+
+.network-people dt {
   font-weight: 650;
+}
+
+.network-people dd {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
 }
 
 .schedule-section {
@@ -764,7 +799,7 @@ p + p {
 
 .footer-brand:hover,
 .footer-nav a:hover,
-.footer-nav a[aria-current='page'] {
+.footer-nav a[aria-current] {
   color: var(--on-dark);
   text-decoration: underline;
 }

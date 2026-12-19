@@ -40,10 +40,12 @@ mounted in a subdirectory, pass an absolute base path, for example
 | `/contacts` | Контакти |
 
 The site root opens `/about`. The main menu uses browser history so its
-pages support direct links and Back and Forward navigation.
+pages support direct links and Back and Forward navigation. Individual
+working networks have pages under `/program/networks/`, linked from
+`/program#networks`.
 
-Edit the page content in `index.html`. To add a page, add a main menu
-link with the Vite base prefix and a matching `<section data-route>` with
+Edit the page content in `index.html`. To add a page, add a link with the Vite
+base prefix and a matching `<section data-route>` with
 an `<h1>` inside `<main>`. `src/main.js` handles navigation and page titles.
 The temporary styles are in `src/style.css`.
 

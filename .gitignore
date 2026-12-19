@@ -4,3 +4,13 @@ dist/
 .env.*
 !.env.example
 .DS_Store
+
+# Local Impeccable installation
+/.agents/skills/impeccable/
+/.claude/skills/impeccable/
+/.cursor/skills/impeccable/
+/.claude/agents/impeccable-*.md
+/.cursor/agents/impeccable-*.md
+/.claude/settings.local.json
+/.codex/hooks.json
+/.cursor/hooks.json
